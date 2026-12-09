@@ -13,12 +13,23 @@ You just need to upload the code using the Arduino IDE, connect the components l
 ## How to build one?
 All the instructions can be found in our **Wiki Page** [![Wiki](https://img.shields.io/badge/docs-on%20Wiki-lightgrey)](https://github.com/zenaro147/NeoGB-Printer/wiki)
 
+**ESP32 board:** you can use the 38-pin ESP32 DevKit with a Micro-USB port or with a USB-C port. Both versions have the same size and pinout, so the wiring and the `config.h` preset are the same. Only the USB port is different, and the [case](/NeoGB_Case) has a version for each.
+
 ## Development Status
 Latest Stable Release  [![Release Version](https://img.shields.io/github/v/release/zenaro147/NeoGB-Printer?style=plastic)](https://github.com/zenaro147/NeoGB-Printer/releases/latest/)  [![Release Date](https://img.shields.io/github/release-date/zenaro147/NeoGB-Printer?style=plastic)](https://github.com/zenaro147/NeoGB-Printer/releases/latest/)
 
 Latest Development Release  [![Release Version](https://img.shields.io/github/release/zenaro147/NeoGB-Printer/all.svg?style=plastic)](https://github.com/zenaro147/NeoGB-Printer/releases/) [![Release Date](https://img.shields.io/github/release-date-pre/zenaro147/NeoGB-Printer.svg?style=plastic)](https://github.com/zenaro147/NeoGB-Printer/releases/) 
 
 Want a PCB for a cleaner design and easy to build? Check my [**PCB project here**](/NeoGB_Printer_PCB) !
+
+## 3D Printed Case
+A compact snap-fit case for the NeoGB PCB, in two versions: one for the Micro-USB ESP32 board and one for the USB-C ESP32 board. Each folder has the OpenSCAD source, ready-to-print STL files and a Bambu Studio project. Print it in PETG.
+
+| [Micro-USB](/NeoGB_Case/Micro-USB) | [USB-C](/NeoGB_Case/USB-C) |
+| --- | --- |
+| ![Micro-USB case](/NeoGB_Case/Micro-USB/preview_front.png) | ![USB-C case](/NeoGB_Case/USB-C/preview_front.png) |
+
+Files, material, print settings and assembly: [**NeoGB_Case**](/NeoGB_Case).
 
 If you still have questions, ask us here or in the **Game Boy Camera Club Discord** [![Discord Group](https://img.shields.io/badge/chat-on%20Discord-738ADB)](https://discord.gg/dKND7cFuqM)
 
