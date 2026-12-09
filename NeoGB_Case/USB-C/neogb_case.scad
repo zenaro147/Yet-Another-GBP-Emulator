@@ -45,7 +45,7 @@ port_g   = 0.15;             // clearance around port openings
 usb_recess = 1.4;            // overmold recess depth into the 2 mm back wall
 plug_g   = 0.5;              // clearance between the lid plug and the AGB port top
 agb_bot_g = 0.3;             // gap between the AGB port bottom and the tray bar under it
-sd_top_g = 0.5;              // extra room above the SD card opening
+sd_top_g = 1.5;              // extra room above the SD card opening (+1 mm after the print, easier to insert)
 sd_x     = [18.84, 47.6];    // SD module (bottom side)
 /* --------------------------------------------------------- */
 
