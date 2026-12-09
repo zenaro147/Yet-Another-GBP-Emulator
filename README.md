@@ -13,9 +13,7 @@ You just need to upload the code using the Arduino IDE, connect the components l
 ## How to build one?
 All the instructions can be found in our **Wiki Page** [![Wiki](https://img.shields.io/badge/docs-on%20Wiki-lightgrey)](https://github.com/zenaro147/NeoGB-Printer/wiki)
 
-The same guides are also in the [`docs`](/docs) folder, together with the guide for the 3D printed case.
-
-**ESP32 board:** you can use the 38-pin ESP32 DevKit with a Micro-USB port or with a USB-C port. Both versions have the same size and pinout, so the wiring and the `config.h` preset are the same. See [ESP32 board: Micro-USB or USB-C](/docs/Hardware-Setup.md#esp32-board-micro-usb-or-usb-c).
+**ESP32 board:** you can use the 38-pin ESP32 DevKit with a Micro-USB port or with a USB-C port. Both versions have the same size and pinout, so the wiring and the `config.h` preset are the same. Only the USB port is different, and the [case](/NeoGB_Case) has a version for each.
 
 ## Development Status
 Latest Stable Release  [![Release Version](https://img.shields.io/github/v/release/zenaro147/NeoGB-Printer?style=plastic)](https://github.com/zenaro147/NeoGB-Printer/releases/latest/)  [![Release Date](https://img.shields.io/github/release-date/zenaro147/NeoGB-Printer?style=plastic)](https://github.com/zenaro147/NeoGB-Printer/releases/latest/)
@@ -31,7 +29,7 @@ A compact snap-fit case for the NeoGB PCB, in two versions: one for the Micro-US
 | --- | --- |
 | ![Micro-USB case](/NeoGB_Case/Micro-USB/preview_front.png) | ![USB-C case](/NeoGB_Case/USB-C/preview_front.png) |
 
-Files, material, print settings and assembly: [**3D Printed Case guide**](/docs/3D-Printed-Case.md).
+Files, material, print settings and assembly: [**NeoGB_Case**](/NeoGB_Case).
 
 If you still have questions, ask us here or in the **Game Boy Camera Club Discord** [![Discord Group](https://img.shields.io/badge/chat-on%20Discord-738ADB)](https://discord.gg/dKND7cFuqM)
 
