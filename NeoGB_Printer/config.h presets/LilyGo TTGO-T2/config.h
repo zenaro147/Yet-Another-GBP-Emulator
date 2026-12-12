@@ -54,6 +54,11 @@
 #define SCREEN_HEIGHT 64
 #define OLED_ROTATE   //Rotate the display by 180°
 
+/***************************
+ * LANGUAGE
+ ***************************/
+//#define LANG_UK           //Ukrainian OLED screens (SSD1306 128x32) and web pages (index_uk.html and remote_uk.html in the www folder of the SD card)
+
 /*************************
  * LED STATUS DEFINITIONS
  *************************/
