@@ -264,6 +264,13 @@ bool handleFileRead(String path) {
   if (path.endsWith("/")) {
     path += "index.html";
   }
+  #ifdef LANG_UK
+  // serve the Ukrainian page (name_uk.html) when it is on the SD card
+  if (path.endsWith(".html")) {
+    String ukPath = path.substring(0, path.length() - 5) + "_uk.html";
+    if (FSYS.exists(ukPath)) path = ukPath;
+  }
+  #endif
   if(FSYS.exists(path)){
     String contentType = getContentType(path);
     

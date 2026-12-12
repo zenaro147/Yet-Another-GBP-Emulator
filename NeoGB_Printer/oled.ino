@@ -1,6 +1,10 @@
 #ifdef USE_OLED
 
+#if defined(LANG_UK) && defined(USE_SSD1306)
+#include "./includes/display/oled_graphics_uk.h"
+#else
 #include "./includes/display/oled_graphics.h"
+#endif
 
 #define PRINTER_ICON_HEIGHT 27
 #define PRINTER_ICON_WIDTH 32
@@ -34,6 +38,17 @@ void oled_writeNumImages(int numTotDump) {
   
   display.setTextSize(1);
   display.setTextColor(OLED_WHITE);
+
+  #if defined(LANG_UK) && defined(USE_SSD1306)
+  // the default font has no Cyrillic: number as text, the word as a bitmap
+  sprintf(textshow, "%d", numTotDump);
+  display.setCursor(56, 15);
+  display.print(textshow);
+  display.drawBitmap(56 + strlen(textshow) * 6 + 3, 14, dumpsWord, DUMPS_WORD_W, DUMPS_WORD_H, OLED_WHITE);
+  display.setCursor(56, 24);
+  display.println(numVersion);
+  return;
+  #endif
 
   sprintf(textshow, "%d Dumps", numTotDump);
 
